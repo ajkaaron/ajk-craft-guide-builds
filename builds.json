@@ -19,8 +19,8 @@
    "url": "https://mobalytics.gg/poe-2/builds"
   },
   {
-   "name": "Maxroll PoE2 build guides",
-   "url": "https://maxroll.gg/poe2"
+   "name": "Maxroll PoE2 league starter tier list (13 Dec 2026)",
+   "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
   }
  ],
  "archetypes": {
@@ -33,7 +33,8 @@
    "Infiltrator Blade of Night (Shadow)",
    "Titan Stampede / Slams (Warrior)",
    "Shield Wall Warbringer (Warrior)",
-   "Squire + Banners Knight (Duelist)"
+   "Squire + Banners Knight (Duelist)",
+   "Thorns Ritualist (Huntress)"
   ],
   "ele_attack": [
    "Ice Shot / Lightning Arrow Deadeye (Ranger)",
