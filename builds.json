@@ -1,0 +1,63 @@
+{
+ "updated": "2026-12-15",
+ "league": "Conquerors of Wraeclast (softcore trade)",
+ "sources": [
+  {
+   "name": "BlazeworksTV Fire Spin2Win Smith of Kitava (Mobalytics)",
+   "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
+  },
+  {
+   "name": "arpgmeta.com tier list + poe.ninja ladder share (14 Dec 2026)",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/"
+  },
+  {
+   "name": "PoB Archives meta, 1.0",
+   "url": "https://pobarchives.com/meta?game=poe2"
+  },
+  {
+   "name": "Mobalytics PoE2 builds",
+   "url": "https://mobalytics.gg/poe-2/builds"
+  },
+  {
+   "name": "Maxroll PoE2 build guides",
+   "url": "https://maxroll.gg/poe2"
+  }
+ ],
+ "archetypes": {
+  "mine": [
+   "Fire Spin2Win Smith of Kitava (BlazeworksTV): your build"
+  ],
+  "phys_attack": [
+   "Master-at-Arms Cyclone / Charged Slash (Duelist)",
+   "Master-at-Arms Eviscerate / Parry (Duelist)",
+   "Infiltrator Blade of Night (Shadow)",
+   "Titan Stampede / Slams (Warrior)",
+   "Shield Wall Warbringer (Warrior)",
+   "Squire + Banners Knight (Duelist)"
+  ],
+  "ele_attack": [
+   "Ice Shot / Lightning Arrow Deadeye (Ranger)",
+   "Lightning Spear Amazon (Huntress)",
+   "Glacial Lance Tactician (Mercenary)",
+   "Permafrost Bolts Witchhunter (Mercenary)",
+   "Emergency Reload Deadeye (Ranger)"
+  ],
+  "caster": [
+   "EDC Blackflame / Radiant Grief Infernalist (Witch)",
+   "ED Contagion Lich (Witch)",
+   "Spark (various)"
+  ],
+  "minion": [
+   "Minion Army Spirit Walker (Huntress)",
+   "Infernal Hounds Infernalist (Witch)",
+   "Spectres (Witch)"
+  ],
+  "chaos_dot": [
+   "Dart Trap / Gas Arrow Infiltrator (Shadow)",
+   "Chaos Dagger / Shades Acolyte of Chayula (Monk)",
+   "Poisonburst Arrow Pathfinder (Ranger)",
+   "Perforate Bleed Master-at-Arms (Duelist)",
+   "ED Contagion / Decay Lich (Witch)"
+  ]
+ }
+}
