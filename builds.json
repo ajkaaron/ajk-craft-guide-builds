@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "league": "Conquerors of Wraeclast (softcore trade)",
  "sources": [
   {
-   "name": "BlazeworksTV Fire Spin2Win Smith of Kitava (Mobalytics)",
+   "name": "BlazeworksTV Smith of Kitava, Eviscerate Swap variant (Mobalytics, updated 15 Dec 2026)",
    "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
   },
   {
@@ -25,7 +25,7 @@
  ],
  "archetypes": {
   "mine": [
-   "Fire Spin2Win Smith of Kitava (BlazeworksTV): your build"
+   "Eviscerate Swap Smith of Kitava (BlazeworksTV): your build"
   ],
   "phys_attack": [
    "Master-at-Arms Cyclone / Charged Slash (Duelist)",
