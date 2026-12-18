@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "league": "Conquerors of Wraeclast (softcore trade)",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
   },
   {
-   "name": "arpgmeta.com tier list + poe.ninja ladder share (14 Dec 2026)",
+   "name": "arpgmeta.com tier list + poe.ninja ladder share (16 Dec 2026)",
    "url": "https://arpgmeta.com/poe-2-builds-tier-list/"
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://mobalytics.gg/poe-2/builds"
   },
   {
-   "name": "Maxroll PoE2 league starter tier list (13 Dec 2026)",
+   "name": "Maxroll PoE2 league starter tier list (17 Dec 2026)",
    "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
   }
  ],
@@ -55,6 +55,7 @@
   ],
   "chaos_dot": [
    "Dart Trap / Gas Arrow Infiltrator (Shadow)",
+   "Poisonburst Arrow Acolyte of Chayula (Monk)",
    "Chaos Dagger / Shades Acolyte of Chayula (Monk)",
    "Poisonburst Arrow Pathfinder (Ranger)",
    "Perforate Bleed Master-at-Arms (Duelist)",
