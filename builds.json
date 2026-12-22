@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "league": "Conquerors of Wraeclast (softcore trade)",
  "sources": [
   {
@@ -19,7 +19,7 @@
    "url": "https://mobalytics.gg/poe-2/builds"
   },
   {
-   "name": "Maxroll PoE2 league starter tier list (17 Dec 2026)",
+   "name": "Maxroll PoE2 league starter tier list (22 Dec 2026)",
    "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
   }
  ],
@@ -31,10 +31,11 @@
    "Master-at-Arms Cyclone / Charged Slash (Duelist)",
    "Master-at-Arms Eviscerate / Parry (Duelist)",
    "Infiltrator Blade of Night (Shadow)",
-   "Titan Stampede / Slams (Warrior)",
+   "Titan Boneshatter / Slams (Warrior)",
    "Shield Wall Warbringer (Warrior)",
    "Squire + Banners Knight (Duelist)",
-   "Thorns Ritualist (Huntress)"
+   "Thorns Ritualist (Huntress)",
+   "Whirling Assault Martial Artist (Monk)"
   ],
   "ele_attack": [
    "Ice Shot / Lightning Arrow Deadeye (Ranger)",
@@ -45,13 +46,11 @@
   ],
   "caster": [
    "EDC Blackflame / Radiant Grief Infernalist (Witch)",
-   "ED Contagion Lich (Witch)",
-   "Spark (various)"
+   "ED Contagion Lich (Witch)"
   ],
   "minion": [
    "Minion Army Spirit Walker (Huntress)",
    "Infernal Hounds Infernalist (Witch)",
-   "Spectres (Witch)",
    "Minion Army Lich (Witch)"
   ],
   "chaos_dot": [
