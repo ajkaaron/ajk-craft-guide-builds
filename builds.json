@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "league": "Conquerors of Wraeclast (softcore trade)",
  "sources": [
   {
@@ -19,7 +19,7 @@
    "url": "https://mobalytics.gg/poe-2/builds"
   },
   {
-   "name": "Maxroll PoE2 league starter tier list (23 Dec 2026)",
+   "name": "Maxroll PoE2 league starter tier list (30 Dec 2026)",
    "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
   }
  ],
@@ -28,12 +28,12 @@
    "Eviscerate Swap Smith of Kitava (BlazeworksTV): your build"
   ],
   "phys_attack": [
-   "Master-at-Arms Cyclone / Charged Slash (Duelist)",
-   "Master-at-Arms Eviscerate / Parry (Duelist)",
-   "Infiltrator Blade of Night (Shadow)",
+   "Master-at-Arms Cyclone / Charged Slash / Eviscerate (Duelist)",
+   "Blade of Night Infiltrator / Assassin (Shadow)",
    "Titan Boneshatter / Slams (Warrior)",
    "Shield Wall Warbringer / Smith of Kitava (Warrior)",
    "Charged Slash / Squire + Banners Knight (Duelist)",
+   "Two-Hand Mace Sunder / Slams Master-at-Arms (Duelist)",
    "Thorns Ritualist (Huntress)",
    "Whirling Assault Martial Artist (Monk)"
   ],
@@ -49,7 +49,8 @@
   "minion": [
    "Minion Army Spirit Walker (Huntress)",
    "Minion Army Infernalist (Witch)",
-   "Minion Army Lich (Witch)"
+   "Minion Army Lich (Witch)",
+   "Minion Army Acolyte of Chayula (Monk)"
   ],
   "chaos_dot": [
    "Dart Trap / Gas Arrow Infiltrator (Shadow)",
